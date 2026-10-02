@@ -29,7 +29,7 @@ cover:
 
 ##### Download
 
-+ [Paper](jmp_092026.pdf)
++ [Paper](jmp_102026.pdf)
 
 ---
 
