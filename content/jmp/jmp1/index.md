@@ -29,14 +29,14 @@ cover:
 
 ##### Download
 
-+ [Paper](jmp_102026.pdf)
++ [Paper](jmp_11102026.pdf)
 
 ---
 
 
 ##### Abstract
 
-I quantitatively study the efficiency in capital allocation and financial risk sharing jointly in a general equilibrium model. Leveraged intermediaries allocate wealth across equity claims to sectors that differ in productivity and risk exposure, and face state-dependent margin constraints. I find that intermediaries shape allocative efficiency through their allocation of risk-bearing capacity across assets. Three forces drive this result. First, strong financial balance sheets support efficient risk sharing and sectoral investment guided by risk-adjusted costs of capital. Second, binding constraints during downturns impair intermediaries' risk allocation across assets, distorting sectoral valuations and investment relative to the unconstrained benchmark persistently. Third, these investment responses change the evolution of capital composition, which in turn shapes the risks investors share and their equilibrium pricing. The model identifies a risk-sharing channel of capital misallocation and characterizes a two-way interaction between financial risk sharing and productive capital accumulation.
+I study how financial intermediaries' allocation of risk-bearing capacity shapes sectoral investment and capital allocation in a production general-equilibrium model. Leveraged intermediaries allocate wealth across equity claims on sectors that differ in productivity and exposure to aggregate shocks, subject to a limit on total portfolio risk. I find that sectoral reallocation feeds back into intermediary wealth dynamics and can slow the recovery of output growth after adverse shocks. Binding constraints reinforce this channel by redirecting allocation of financial risk and real capital away the unconstrained equilibrium. The investment distortions persist over a twenty-year simulation horizon, despite firms facing no financing constraints. Binding constraints also redistribute welfare: households incur losses, while intermediaries can gain. These welfare effects are less pronounced when capital across sectors is distributed more balancedly. The paper highlights intermediaries' role as *risk allocators*, showing how their allocation of risk-bearing capacity across assets shapes sectoral investment and the recovery of output growth.
 
 ---
 
