@@ -29,14 +29,14 @@ cover:
 
 ##### Download
 
-+ [Paper](jmp_11102026.pdf)
++ [Paper](JMP_11222026.pdf)
 
 ---
 
 
 ##### Abstract
 
-I study how financial intermediaries' allocation of risk-bearing capacity shapes sectoral investment and capital allocation in a production general-equilibrium model. Leveraged intermediaries allocate wealth across equity claims on sectors that differ in productivity and exposure to aggregate shocks, subject to a limit on total portfolio risk. I find that sectoral reallocation feeds back into intermediary wealth dynamics and can slow the recovery of output growth after adverse shocks. Binding constraints reinforce this channel by redirecting allocation of financial risk and real capital away the unconstrained equilibrium. The investment distortions persist over a twenty-year simulation horizon, despite firms facing no financing constraints. Binding constraints also redistribute welfare: households incur losses, while intermediaries can gain. These welfare effects are less pronounced when capital across sectors is distributed more balancedly. The paper highlights intermediaries' role as *risk allocators*, showing how their allocation of risk-bearing capacity across assets shapes sectoral investment and the recovery of output growth.
+I study how financial intermediaries' allocation of risk-bearing capacity shapes sectoral investment and capital allocation in a production general-equilibrium model. Leveraged intermediaries allocate wealth across equity claims on sectors that differ in productivity and exposure to aggregate shocks, subject to a limit on total portfolio risk. I find that sectoral reallocation feeds back into intermediary wealth dynamics and can slow the recovery of output growth after adverse shocks. Binding constraints reinforce this channel by redirecting allocation of financial risk and real capital away the unconstrained equilibrium. The investment distortions persist over a twenty-year simulation horizon, despite firms facing no financing constraints. Binding constraints also redistribute welfare: households incur losses, while intermediaries can gain. The paper highlights intermediaries' role as *risk allocators*, showing how their allocation of risk-bearing capacity across assets shapes sectoral investment and the recovery of output growth.
 
 ---
 
