@@ -7,6 +7,7 @@ description: "Yucheng Zhou's news on research."
 ---
 
 ---
+📣 3/2027 Job market paper **A Macro-Finance Model of Capital Reallocation and Misallocation** will be presented at *MFA* in Chicago, IL <br><br>
 📣 1/2027 Job market paper **A Macro-Finance Model of Capital Reallocation and Misallocation** will be presented at *AFA Ph.D. Poster*, DC <br><br>
 📣 10/2026 Job market paper **A Macro-Finance Model of Capital Reallocation and Misallocation** will be presented at *FMA Doctoral Student Consortium*, FL <br><br>
 📣 10/2026 Job market paper **A Macro-Finance Model of Capital Reallocation and Misallocation** will be presented at *Economics Graduate Student Conference*, MO <br><br>
