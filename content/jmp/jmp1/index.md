@@ -25,7 +25,7 @@ cover:
 + 10/2026 Presentation at *Economics Graduate Student Conference* <br>
 + 10/2026 Presentation at *FMA Doctoral Student Consortium* <br>
 + 1/2027 Poster at *AFA Ph.D. session* <br>
-+ 1/2027 Presentation at *MFA*
++ 3/2027 Presentation at *MFA*
 ---
 
 ##### Download
