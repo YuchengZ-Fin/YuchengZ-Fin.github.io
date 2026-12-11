@@ -21,23 +21,23 @@ cover:
 ---
 ##### News 📣
 
-+ 9/2026 Presentation at *NSE PhD and Postdoctoral Workshop*  <br>
-+ 10/2026 Presentation at *Economics Graduate Student Conference* <br>
-+ 10/2026 Presentation at *FMA Doctoral Student Consortium* <br>
++ 3/2027 Presentation at *MFA* <br>
 + 1/2027 Poster at *AFA Ph.D. session* <br>
-+ 3/2027 Presentation at *MFA*
++ 10/2026 Presentation at *FMA Doctoral Student Consortium* <br>
++ 10/2026 Presentation at *Economics Graduate Student Conference* <br>
++ 9/2026 Presentation at *NSE PhD and Postdoctoral Workshop* 
 ---
 
 ##### Download
 
-+ [Paper](JMP_11222026.pdf)
++ [Paper](JMP_12102026.pdf)
 
 ---
 
 
 ##### Abstract
 
-I study how financial intermediaries' allocation of risk-bearing capacity shapes sectoral investment and capital allocation in a production general-equilibrium model. Leveraged intermediaries allocate wealth across equity claims on sectors that differ in productivity and exposure to aggregate shocks, subject to a limit on total portfolio risk. I find that sectoral reallocation feeds back into intermediary wealth dynamics and can slow the recovery of output growth after adverse shocks. Binding constraints reinforce this channel by redirecting allocation of financial risk and real capital away the unconstrained equilibrium. The investment distortions persist over a twenty-year simulation horizon, despite firms facing no financing constraints. Binding constraints also redistribute welfare: households incur losses, while intermediaries can gain. The paper highlights intermediaries' role as *risk allocators*, showing how their allocation of risk-bearing capacity across assets shapes sectoral investment and the recovery of output growth.
+How do financial intermediaries affect where capital is invested? In a production economy with two sectors that differ in productivity and risk, leveraged intermediaries hold equity in both sectors and allocate their risk-bearing capacity subject to a constraint on total risk exposure. Sectoral reallocation can reduce the risk compensation intermediaries earn as they rebuild wealth. This feedback can slow the recovery of output growth even in the unconstrained economy. In distress, a binding constraint reinforces this feedback. It also generates capital misallocation by changing relative costs of capital. Sectoral investment rates remain distorted for decades, even though firms face no financing constraints. The risk constraint also redistributes welfare across investors, with losses for households and potential gains for intermediaries.
 
 ---
 
