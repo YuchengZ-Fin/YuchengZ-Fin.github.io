@@ -24,7 +24,7 @@ editPost:
 
 ---
 ##### Download:
-+ [Paper (New)](CKMZ_03312026.pdf)
++ [Paper (New)](CKMZ_12112026.pdf)
 <!-- - [Paper](paper.pdf)
 - [Online appendix](appendix.pdf)
 - [Code and data](https://github.com/paper_repo) -->
